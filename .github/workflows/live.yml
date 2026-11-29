@@ -307,7 +307,7 @@ jobs:
           npm install
           # Two README blocks need this package installed, not just its deps.
           # The command block calls `tiktok-scraper` by name, and the import
-          # block does `from "@brightdata/tiktok-scraper-node"`. So pack once
+          # block does `from "@brightdata/tiktok-scraper"`. So pack once
           # and install it twice: globally for the command, and into
           # node_modules under its own name for the import. --no-save keeps the
           # self-reference out of package.json.

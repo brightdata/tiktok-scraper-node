@@ -127,7 +127,7 @@ instead of raw rows. `scrape` never rejects for one bad account; check `ok`
 before reading `posts`:
 
 ```javascript
-import { scrape } from "@brightdata/tiktok-scraper-node";
+import { scrape } from "@brightdata/tiktok-scraper";
 
 for (const outcome of await scrape(["tiktok", "zz_not_a_real_account_zz"], { limit: 1 })) {
   if (outcome.ok) {
